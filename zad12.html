@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="pl">
+<html>
 <head>
 <meta charset="UTF-8">
 <title>Jednostki miar</title>
@@ -8,6 +8,7 @@
 <body>
 
 <table border="1" width="100%" cellspacing="0" cellpadding="0">
+
 <tr>
 <td align="center">
 <h1>Jednostki miar.</h1>
@@ -16,11 +17,9 @@
 
 <tr>
 <td>
-<h2><u>Zastosowanie:</u><br>
-Jednostki bezwzględne</h2>
-
+<h2><u>Zastosowanie:</u></h2>
+<h2>Jednostki bezwzględne</h2>
 (np. cm, mm, in, pt) są używane, gdy zależy Ci na dokładnych wymiarach na wydruku, niezależnie od rozdzielczości urządzenia (ekranu).
-
 <br><br>
 </td>
 </tr>
@@ -28,13 +27,12 @@ Jednostki bezwzględne</h2>
 <tr>
 <td>
 <b><u>Jednostki miar bezwzględnych w CSS</u></b><br>
-
 px (piksel): Najczęściej używana jednostka na ekranie, 1px = 1/96 cala.<br>
 cm (centymetr): 1 cm = 2.54 cm = 96px.<br>
 mm (milimetr): 1 mm = 1/10 cm.<br>
 in (cal): 1 cal = 2.54 cm = 96px.<br>
 pt (punkt): 1 punkt = 1/72 cala<br>
-często w typografii → sztuka i technika projektowania, układania i komponowania tekstu tak, by był czytelny, estetyczny).</span><br>
+(często w typografii → sztuka i technika projektowania, układania i komponowania tekstu tak, by był czytelny, estetyczny).<br>
 pc (pica): 1 pica = 12 punktów.<br>
 Q (ćwierć milimetra): 1Q = 1/40 cm (nowa jednostka w CSS3).
 </td>
@@ -48,15 +46,11 @@ Q (ćwierć milimetra): 1Q = 1/40 cm (nowa jednostka w CSS3).
 
 <tr>
 <td>
-<h2>
-<u>Zastosowanie:</u><br>
-Jednostki miar względnych w CSS
-</h2>
+<h2><u>Zastosowanie:</u></h2>
+<h2>Jednostki miar względnych w CSS</h2>
 
 a)Responsywność: Dzięki nim elementy elastycznie dostosowują się do różnych rozmiarów ekranów, co jest podstawą projektowania dla wielu urządzeń.<br>
-
 b)Skalowalność: rem i em ułatwiają zmianę rozmiaru tekstu i elementów w całym projekcie poprzez modyfikację tylko jednej wartości bazowej.<br>
-
 c)Układ: vw, vh, vmin, vmax pozwalają tworzyć układy, które reagują na dynamiczne zmiany rozmiaru okna, np. pełnoekranowe sekcje.
 <br><br>
 </td>
@@ -64,50 +58,35 @@ c)Układ: vw, vh, vmin, vmax pozwalają tworzyć układy, które reagują na dyn
 
 <tr>
 <td>
-Jednostki miar względnych w CSS</h1>
+<h1>Jednostki miar względnych w CSS</h1>
+
 <u>a)Jednostki względem rozmiaru czcionki</u><br>
 
+&nbsp;&nbsp;&nbsp;&nbsp;em: Względne do rozmiaru czcionki bieżącego elementu lub jego rodzica. Dobre do skalowania elementów wewnątrz bloku.<br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;em: Względne do rozmiaru czcionki bieżącego elementu lub jego rodzica. Dobre do skalowania elementów wewnątrz bloku.
-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;rem (Root em): Względne do rozmiaru czcionki elementu głównego (<html>). Zapewnia spójne skalowanie całej strony.<br>
 
+&nbsp;&nbsp;&nbsp;&nbsp;ex: Względne do wysokości małej litery 'x' w bieżącej czcionce.<br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;rem (Root em): Względne do rozmiaru czcionki elementu głównego (<html>). Zapewnia spójne skalowanie całej strony.
-<br>
-
-
-&nbsp;&nbsp;&nbsp;&nbsp;ex: Względne do wysokości małej litery 'x' w bieżącej czcionce.
-<br>
-
-
-&nbsp;&nbsp;&nbsp;&nbsp;ch: Względne do szerokości cyfry '0' w bieżącej czcionce.
-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ch: Względne do szerokości cyfry '0' w bieżącej czcionce.<br>
 
 <u>b)Jednostki względem okna przeglądarki (Viewport)</u><br>
 
-
 &nbsp;&nbsp;&nbsp;&nbsp;vw (Viewport Width): 1% szerokości okna przeglądarki.<br>
 
+&nbsp;&nbsp;&nbsp;&nbsp;vh (Viewport Height): 1% wysokości okna przeglądarki. Idealne do elementów zajmujących całą wysokość ekranu.<br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;vh (Viewport Height): 1% wysokości okna przeglądarki. Idealne do elementów zajmujących całą wysokość ekranu.
-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;vmin: 1% mniejszego wymiaru (szerokości lub wysokości) okna przeglądarki.<br>
 
-
-&nbsp;&nbsp;&nbsp;&nbsp;vmin: 1% mniejszego wymiaru (szerokości lub wysokości) okna przeglądarki.
-<br>
-
-
-&nbsp;&nbsp;&nbsp;&nbsp;vmax: 1% większego wymiaru (szerokości lub wysokości) okna przeglądarki.
-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;vmax: 1% większego wymiaru (szerokości lub wysokości) okna przeglądarki.<br>
 
 <u>c)Inne jednostki względne</u><br>
 
-
 &nbsp;&nbsp;&nbsp;&nbsp;% (Procent): Względne do rozmiaru elementu nadrzędnego (kontenera).
-
 
 </td>
 </tr>
+
 </table>
 
 </body>
