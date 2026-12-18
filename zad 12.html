@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Jednostki miar</title>
+</head>
+<body>
+
+<table border="1" width="100%" cellspacing="0" cellpadding="0">
+<tr>
+<td align="center">
+<h1><span style="background-color: lightblue;">Jednostki miar.</span></h1>
+</td>
+</tr>
+
+<tr>
+<td>
+<h2><span style="background-color: lightblue;"><u>Zastosowanie:</u></span><br>
+<span style="background-color: lightblue;">Jednostki bezwzględne</span></h2>
+<span style="background-color: lightblue;">
+(np. cm, mm, in, pt) są używane, gdy zależy Ci na dokładnych wymiarach na wydruku, niezależnie od rozdzielczości urządzenia (ekranu).
+</span>
+<br><br>
+</td>
+</tr>
+
+<tr>
+<td>
+<b><span style="background-color: lightblue;"><u>Jednostki miar bezwzględnych w CSS</u></span></b><br>
+
+<span style="background-color: lightblue;">px (piksel): Najczęściej używana jednostka na ekranie, 1px = 1/96 cala.</span><br>
+<span style="background-color: lightblue;">cm (centymetr): 1 cm = 2.54 cm = 96px.</span><br>
+<span style="background-color: lightblue;">mm (milimetr): 1 mm = 1/10 cm.</span><br>
+<span style="background-color: lightblue;">in (cal): 1 cal = 2.54 cm = 96px.</span><br>
+<span style="background-color: lightblue;">pt (punkt): 1 punkt = 1/72 cala</span><br>
+<span style="background-color: lightblue;">(często w typografii → sztuka i technika projektowania, układania i komponowania tekstu tak, by był czytelny, estetyczny).</span><br>
+<span style="background-color: lightblue;">pc (pica): 1 pica = 12 punktów.</span><br>
+<span style="background-color: lightblue;">Q (ćwierć milimetra): 1Q = 1/40 cm (nowa jednostka w CSS3).</span>
+</td>
+</tr>
+
+<tr>
+<td>
+<br>
+</td>
+</tr>
+
+<tr>
+<td>
+<h2>
+<span style="background-color: lightblue;"><u>Zastosowanie:</u></span><br>
+<span style="background-color: lightblue;">Jednostki miar względnych w CSS</span>
+</h2>
+
+<span style="background-color: lightblue;">a)Responsywność: Dzięki nim elementy elastycznie dostosowują się do różnych rozmiarów ekranów, co jest podstawą projektowania dla wielu urządzeń.</span><br>
+
+<span style="background-color: lightblue;">b)Skalowalność: rem i em ułatwiają zmianę rozmiaru tekstu i elementów w całym projekcie poprzez modyfikację tylko jednej wartości bazowej.</span><br>
+
+<span style="background-color: lightblue;">c)Układ: vw, vh, vmin, vmax pozwalają tworzyć układy, które reagują na dynamiczne zmiany rozmiaru okna, np. pełnoekranowe sekcje.</span>
+<br><br>
+</td>
+</tr>
+
+<tr>
+<td>
+<h1><span style="background-color: lightblue;">Jednostki miar względnych w CSS</span></h1>
+
+<u><span style="background-color: lightblue;">a)Jednostki względem rozmiaru czcionki</span></u><br>
+
+<span style="background-color: lightblue;">
+&nbsp;&nbsp;&nbsp;&nbsp;em: Względne do rozmiaru czcionki bieżącego elementu lub jego rodzica. Dobre do skalowania elementów wewnątrz bloku.
+</span><br>
+
+<span style="background-color: lightblue;">
+&nbsp;&nbsp;&nbsp;&nbsp;rem (Root em): Względne do rozmiaru czcionki elementu głównego (<html>). Zapewnia spójne skalowanie całej strony.
+</span><br>
+
+<span style="background-color: lightblue;">
+&nbsp;&nbsp;&nbsp;&nbsp;ex: Względne do wysokości małej litery 'x' w bieżącej czcionce.
+</span><br>
+
+<span style="background-color: lightblue;">
+&nbsp;&nbsp;&nbsp;&nbsp;ch: Względne do szerokości cyfry '0' w bieżącej czcionce.
+</span><br>
+
+<u><span style="background-color: lightblue;">b)Jednostki względem okna przeglądarki (Viewport)</span></u><br>
+
+<span style="background-color: lightblue;">
+&nbsp;&nbsp;&nbsp;&nbsp;vw (Viewport Width): 1% szerokości okna przeglądarki.
+</span><br>
+
+<span style="background-color: lightblue;">
+&nbsp;&nbsp;&nbsp;&nbsp;vh (Viewport Height): 1% wysokości okna przeglądarki. Idealne do elementów zajmujących całą wysokość ekranu.
+</span><br>
+
+<span style="background-color: lightblue;">
+&nbsp;&nbsp;&nbsp;&nbsp;vmin: 1% mniejszego wymiaru (szerokości lub wysokości) okna przeglądarki.
+</span><br>
+
+<span style="background-color: lightblue;">
+&nbsp;&nbsp;&nbsp;&nbsp;vmax: 1% większego wymiaru (szerokości lub wysokości) okna przeglądarki.
+</span><br>
+
+<u><span style="background-color: lightblue;">c)Inne jednostki względne</span></u><br>
+
+<span style="background-color: lightblue;">
+&nbsp;&nbsp;&nbsp;&nbsp;% (Procent): Względne do rozmiaru elementu nadrzędnego (kontenera).
+</span>
+
+</td>
+</tr>
+</table>
+
+</body>
+</html>
